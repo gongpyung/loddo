@@ -6,7 +6,7 @@
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-00D9FF?style=for-the-badge&logo=github)](https://loddo.kr)
 
-[사이트 바로가기](https://loddo.kr) · [기능 요청](https://github.com/gongpyung/loddo/issues)
+[사이트 바로가기](https://loddo.kr) · [기능 요청](https://github.com/kimjno/loddo/issues)
 
 </div>
 
@@ -63,7 +63,7 @@
 
 ```bash
 # 저장소 클론
-git clone https://github.com/gongpyung/loddo.git
+git clone https://github.com/kimjno/loddo.git
 cd loddo
 
 # 의존성 설치
